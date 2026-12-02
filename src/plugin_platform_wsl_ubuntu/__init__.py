@@ -30,7 +30,7 @@ from liminal_libs.machines.wsl import WslDistribution, WslError
 
 from .apis import APIS, facts
 
-__version__ = "0.10.1"
+__version__ = "0.10.2"
 
 
 def _read_text(url: str) -> str:
